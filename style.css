@@ -82,18 +82,28 @@ body {
 
 .header-content {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
     padding: 16px 0;
-    flex-wrap: wrap;
     gap: 16px;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 12px;
+    justify-content: space-between;
+    width: 100%;
     color: var(--primary);
+}
+
+.top_left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top_right {
+    display: flex;
+    align-items: center;
 }
 
 .logo-icon {
@@ -106,13 +116,14 @@ body {
     justify-content: center;
     font-size: 20px;
     color: white;
-    box-shadow: 0 4px 8px rgba(var(--primary-rgb), 0.2);
+    box-shadow: 0 4px 8px rgba(79, 128, 224, 0.2);
 }
 
 .logo h1 {
     font-size: 24px;
     font-weight: 700;
     color: var(--text);
+    margin: 0;
 }
 
 .nav {
@@ -182,7 +193,7 @@ body {
 .theme-toggle:hover {
     border-color: var(--primary);
     color: var(--primary);
-    box-shadow: 0 0 0 4px rgba(var(--primary-rgb), 0.15);
+    box-shadow: 0 0 0 4px rgba(79, 128, 224, 0.15);
     transform: scale(1.05);
 }
 
@@ -970,4 +981,76 @@ body {
     margin-bottom: 8px;
     color: var(--text);
     font-size: 1em;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: var(--text);
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-content {
+        padding: 12px 0;
+        gap: 12px;
+    }
+    
+    .logo h1 {
+        font-size: 20px;
+    }
+    
+    .nav {
+        gap: 4px;
+    }
+    
+    .nav-btn {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 16px;
+    }
+    
+    .notices-grid, .marketplace-grid, .land-grid, .transport-grid, .schemes-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .modal-content {
+        width: 95%;
+        margin: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+    
+    .logo h1 {
+        font-size: 18px;
+    }
+    
+    .nav-btn {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+    
+    .stat-card {
+        padding: 16px;
+    }
+    
+    .form-container {
+        padding: 20px;
+    }
 }

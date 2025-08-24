@@ -12,8 +12,19 @@
     <header class="header">
         <div class="container header-content">
             <div class="logo">
-                <div class="logo-icon">📌</div>
-                <h1>Community Notice Board</h1>
+                <div class="top_left">
+                    <div class="logo-icon" style="display: inline;">📌</div>
+                    <h1 style="display: inline;">Community Notice Board</h1>
+                </div>
+                <div class="top_right">
+                    <div class="controls">
+                        <span class="user-welcome" id="user-welcome"></span>
+                        <div class="auth-controls">
+                            <button class="btn btn-secondary" id="auth-btn">Log In</button>
+                        </div>
+                        <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                    </div>
+                </div>
             </div>
             <nav class="nav">
                 <button class="nav-btn active" data-view="dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</button>
@@ -29,13 +40,6 @@
                 <button class="nav-btn" data-view="transport"><i class="fas fa-truck"></i> Transport</button>
                 <button class="nav-btn" data-view="schemes"><i class="fas fa-hand-holding-usd"></i> Schemes</button>
             </nav>
-            <div class="controls">
-                <span class="user-welcome" id="user-welcome"></span>
-                <div class="auth-controls">
-                    <button class="btn btn-secondary" id="auth-btn">Log In</button>
-                </div>
-                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
-            </div>
         </div>
     </header>
 
